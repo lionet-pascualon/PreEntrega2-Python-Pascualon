@@ -1,0 +1,7 @@
+setup.py
+TuModeloDeClientes_Pascualon.egg-info/PKG-INFO
+TuModeloDeClientes_Pascualon.egg-info/SOURCES.txt
+TuModeloDeClientes_Pascualon.egg-info/dependency_links.txt
+TuModeloDeClientes_Pascualon.egg-info/top_level.txt
+mi_paquete/Cliente.py
+mi_paquete/__init__.py
